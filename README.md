@@ -1,92 +1,65 @@
 # Intro to Programming 🚀
 
-## Description
+## Overview
 
-This repository, `Intro-to-Programming`, appears to be a foundational collection of Jupyter Notebooks designed to introduce programming concepts. Based on the file names, it covers fundamental topics such as arithmetic, variables, data types, conditional statements, and lists. The project is licensed under the MIT License.
+This repository is a personal self-learning log and review of my journey through the fundamentals of Python programming. After completing these five Jupyter Notebooks, I organized them here as a quick-reference guide covering everything from basic arithmetic and variables to functions, conditionals, and lists. The project is licensed under the MIT License.
 
 ## Table of Contents
 
-- [Project Title & Badges](#project-title--badges)
-- [Description](#description)
-- [Table of Contents](#table-of-contents)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Installation](#installation)
-- [Usage](#usage)
-- [How to Use](#how-to-use)
-- [Project Structure](#project-structure)
-- [Contributing](#contributing)
-- [License](#license)
-- [Important Links](#important-links)
-- [Footer](#footer)
+* [Overview](#overview)
+* [What I Learned](#what-i-learned-)
+* [Key Takeaways](#key-takeaways-)
+* [Tools Used](#tools-used-)
+* [How to Run in VS Code](#how-to-run-in-vs-code-%EF%B8%8F)
+* [Learning Path & Structure](#learning-path--structure-)
+* [License](#license-)
+* [Important Links](#important-links-)
 
-## Features ✨
+## What I Learned ✨
 
-- **Introduction to Core Programming Concepts**: Covers essential topics like:
-  - Arithmetic Operations and Variable Assignment
-  - Understanding Data Types
-  - Conditional Logic and Control Flow
-  - Introduction to Lists
-  - Functions
-- **Jupyter Notebook Format**: Utilizes `.ipynb` files, ideal for interactive learning and data exploration.
-- **Clear Learning Modules**: Each notebook seems to focus on a specific programming concept, facilitating a structured learning path.
+Each notebook captures a core building block I practiced and reviewed:
 
-## Tech Stack 💻
+* **Arithmetic and Variables (`Arithmetic and Variables.ipynb`)**: Printing outputs, basic math and exponentiation (`**`), updating variable values, calculating seconds across 4 years (including leap years), and recognizing `NameError` typos.
+* **Data Types (`Data Types.ipynb`)**: Working with `int`, `float`, `bool`, and `str`, rounding with `round()`, checking string length with `len()`, type casting with `float()`, string concatenation/repetition, and understanding `TypeError` mismatches.
+* **Conditions and Conditional Statements (`Conditions and Conditional Statements.ipynb`)**: Writing comparisons (`==`, `<`, `>=`), structuring `if` / `elif` / `else` logic, and building practical functions for temperature checks, tax brackets, and weight-based dosage.
+* **Intro to Lists (`Intro to Lists.ipynb`)**: Creating and modifying lists (`.append()`, `.remove()`), indexing (including negative indices), slicing, and summarizing numeric data with `len()`, `min()`, `max()`, and `sum()`.
+* **Functions (`Functions.ipynb`)**: Defining reusable functions with single and multiple parameters, returning values, observing local variable scope, and creating simple no-argument functions.
 
-- **Primary Language**: Python (inferred from Jupyter Notebooks)
-- **Environment**: Jupyter Notebook
+## Key Takeaways 🧠
 
-## Installation ⚙️
+* Breaking problems into small, named variables and reusable functions makes code much easier to read and update.
+* Keeping track of **data types** and **variable scope** helps prevent the most common `TypeError` and `NameError` bugs.
+* Deliberately testing error cases inside notebooks is a helpful way to remember how Python responds when something goes wrong.
 
-To run the Jupyter Notebooks in this repository, you will need to have Python and Jupyter Notebook installed. 
+## Tools Used 💻
 
-1.  **Install Python**: If you don't have Python installed, download it from [python.org](https://www.python.org/downloads/).
-2.  **Install Jupyter Notebook**: Open your terminal or command prompt and run:
-    ```bash
-    pip install notebook
-    ```
-3.  **Clone the Repository**: Download or clone this repository to your local machine:
-    ```bash
-    git clone https://github.com/LowZhiHorng/Intro-to-Programming.git
-    cd Intro-to-Programming
-    ```
-4.  **Launch Jupyter Notebook**: Navigate to the repository's directory in your terminal and start Jupyter Notebook:
-    ```bash
-    jupyter notebook
-    ```
-    This will open a new tab in your web browser, where you can navigate to and open the `.ipynb` files to start learning.
+* **Language**: Python
+* **Environment**: Visual Studio Code (with the integrated Jupyter extension)
+* **Version Control**: Git & GitHub Desktop
 
-## Usage 📚
+## How to Run in VS Code ⚙️
 
-This repository is designed for individuals new to programming. Each Jupyter Notebook (`.ipynb` file) serves as a module to learn specific programming concepts.
+If you'd like to open or review these notebooks yourself, the easiest setup is directly inside **Visual Studio Code**—no terminal server commands needed.
 
-### Real-world Use Cases:
+1. **Install Python**: Download and install Python from [python.org](https://www.python.org/downloads/) *(check "Add Python to PATH" during installation)*.
+2. **Install VS Code**: Download it from [code.visualstudio.com](https://code.visualstudio.com/).
+3. **Install Extensions**: In VS Code, open **Extensions** (`Ctrl+Shift+X` / `Cmd+Shift+X`) and install:
+   * **Python** (by Microsoft)
+   * **Jupyter** (by Microsoft)
+4. **Clone the Repository**: Clone it with **GitHub Desktop** (or run `git clone https://github.com/LowZhiHorng/Intro-to-Programming.git`).
+5. **Open & Run**: Open the `Intro-to-Programming` folder in VS Code, click any `.ipynb` file, select your **Python 3** kernel in the top-right corner, and run any cell.
 
-While this is an introductory repository, the concepts learned here are fundamental to:
+## Learning Path & Structure 📁
 
-- **Software Development**: Building applications, websites, and tools.
-- **Data Science & Analysis**: Manipulating and analyzing data, building models.
-- **Automation**: Scripting repetitive tasks.
-- **Web Development**: Creating dynamic web content and back-end services.
+I recommend going through the notebooks in this order for a smooth progression:
 
-## How to Use 📖
+1. `Arithmetic and Variables.ipynb`
+2. `Data Types.ipynb`
+3. `Conditions and Conditional Statements.ipynb`
+4. `Intro to Lists.ipynb`
+5. `Functions.ipynb`
 
-Simply open the `.ipynb` files within the Jupyter Notebook environment. Each notebook contains code cells and markdown cells:
-
-- **Markdown Cells**: Provide explanations, descriptions, and learning objectives.
-- **Code Cells**: Contain Python code examples that you can run interactively. You can modify the code, experiment, and see the results immediately.
-
-**Recommended learning path:**
-
-1.  Start with `Arithmetic and Variables.ipynb`.
-2.  Progress to `Data Types.ipynb`.
-3.  Understand `Conditions and Conditional Statements.ipynb`.
-4.  Learn about `Intro to Lists.ipynb`.
-5.  Finally, explore `Functions.ipynb`.
-
-## Project Structure 📁
-
-```
+```text
 Intro-to-Programming/
 ├── Arithmetic and Variables.ipynb
 ├── Conditions and Conditional Statements.ipynb
@@ -97,37 +70,15 @@ Intro-to-Programming/
 └── README.md
 ```
 
-## Contributing 🤝
-
-Contributions are welcome! Please follow these steps:
-
-1.  Fork the repository.
-2.  Create a new branch (`git checkout -b feature/your-feature-name`).
-3.  Make your changes.
-4.  Commit your changes (`git commit -m 'Add some feature'
-`).
-5.  Push to the branch (`git push origin feature/your-feature-name`).
-6.  Open a Pull Request.
-
 ## License 📄
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ## Important Links 🔗
 
-- **Repository**: [Intro-to-Programming](https://github.com/LowZhiHorng/Intro-to-Programming)
-
-## Footer 🌟
-
---- 
-
-**© 2023 [LowZhiHorng](https://github.com/LowZhiHorng). All rights reserved.** 
-
-*   **Star this repo ⭐**
-*   **Fork this repo 🍴**
-*   **Open an issue ❗**
+* **Repository**: [Intro-to-Programming](https://github.com/LowZhiHorng/Intro-to-Programming)
+* **GitHub Profile**: [@LowZhiHorng](https://github.com/LowZhiHorng)
 
 ---
 
----
-**<p align="center">Generated by [ReadmeCodeGen](https://www.readmecodegen.com/)</p>**
+**© 2026 [LowZhiHorng](https://github.com/LowZhiHorng).** Feel free to explore, fork, or use these notes as a reference for your own Python learning!
